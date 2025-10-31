@@ -1,5 +1,5 @@
 {
-  "name": "@jimpick/mcp-json-db-collection-server",
+  "name": "@iflow-mcp/mcp-json-db-collection-server",
   "version": "0.0.1",
   "description": "Use Model Context Protocol with multiple Fireproof JSON document databases",
   "private": false,
